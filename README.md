@@ -28,6 +28,8 @@
 </p>
 
 ## 🔥 News
+[2026.9.10] Fix the default parameter issue in the gen1 dataset representation conversion script, and resolve the weight permission issue.
+
 [2026.6.4] Update the README and release the code
 
 [2026.6.8] Release the model
