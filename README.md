@@ -28,11 +28,11 @@
 </p>
 
 ## 🔥 News
-[2026.9.10] Fix the default parameter issue in the gen1 dataset representation conversion script, and resolve the weight permission issue.
-
 [2026.6.4] Update the README and release the code
 
 [2026.6.8] Release the model
+
+[2026.9.10] Fix the default parameter issue in the gen1 dataset representation conversion script, and resolve the weight permission issue.
 
 ## 🌍 Overview
 Ev-DTAD is a novel event-based object detection framework that combines compact temporal event encoding with temporal-relational feature reasoning. Our approach introduces HTA-RGB, a hierarchical temporal aggregation representation, and FHTF, a frequency-aware hypergraph temporal fusion module, to jointly capture intra-/inter-window event dynamics and high-order feature dependencies.
